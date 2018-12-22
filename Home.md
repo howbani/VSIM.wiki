@@ -1,0 +1,1 @@
+New Simulation Platform: To simulate HERO, we developed a new platform with graphical user interface that provides detailed visualization of simulation runs with lots of relevant pieces of information.  The source code of this work is available online through the link: http://staff.ustc.edu.cn/~anmande/hero/.
